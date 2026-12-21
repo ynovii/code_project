@@ -3,3 +3,7 @@
 /node_modules
 yarn-error.log
 /dev-build
+server/*.sqlite*
+.env
+.env.*
+/docs/*.js.map

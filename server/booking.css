@@ -1,0 +1,17 @@
+.booking-box{background:var(--purple);max-width:1060px}
+.booking-box form{background:var(--soft);align-self:stretch}
+.booking-box label{display:block;margin-bottom:20px;font-weight:700}
+.booking-box form p{font-size:15px}
+.booking-box .pill{margin:18px 6px 0 0}
+#choice{overflow-wrap:anywhere}
+#change{display:inline-block;margin-top:26px;text-decoration:underline;text-underline-offset:5px;font-weight:700}
+
+.request form>label.booking-consent:not([hidden]){
+ display:flex;align-items:flex-start;gap:12px;cursor:pointer;margin:20px 0 16px;
+ font-size:clamp(14px,1vw,16px);line-height:1.42;font-weight:500;
+}
+.booking-consent input[type=checkbox]{
+ flex:none;display:block;width:20px;height:20px;min-height:0;margin:1px 0 0;
+ padding:0;cursor:pointer;appearance:auto;accent-color:#151417;
+}
+.booking-consent input:focus-visible{outline:2px solid #6b47cd;outline-offset:3px}

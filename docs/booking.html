@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Запись в Dance Fit Space</title>
+<a href="https://dance-fit-space-nn.twiggypopcorn64.chatgpt.site/booking">Перейти к записи в студию</a>
+<script>
+const link = document.querySelector("a")
+const target = new URL(link.href)
+const params = new URLSearchParams(location.search)
+for (const key of ["choice","teacher","week","day","slot","selected","type","f0","f1","f2","f3"]) {
+  if(params.has(key)) target.searchParams.set(key, params.get(key))
+}
+link.href = target.href
+location.replace(link.href)
+</script></html>

@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Запись в студию — Dance Fit Space</title>
+<meta name="description" content="Студия танцев на Казанском шоссе — танцы, йога в гамаках и пилатес для детей, подростков и взрослых">
+<link rel="icon" href="assets/imgFlower.svg">
+<link rel="stylesheet" href="style.css?v=consent1"><script defer src="inside.js?v=consent1"></script></head>
+<body class="inner booking" id="top">
+<a class="skip" href="#content">К содержанию</a><header><a href="index.html" aria-label="На главную"><span class="dfs-type">DFS</span></a>
+<nav id="menu"><a href="directions.html">направления</a><a href="schedule.html">расписание</a><a href="teachers.html">преподаватели</a><a href="about.html">мы</a><a href="prices.html">абонементы</a></nav>
+<a aria-current="page" href="booking.html" class="pill green">Записаться</a><button class="burger" aria-controls="menu" aria-expanded="false" aria-label="Открыть меню"><i aria-hidden="true"></i></button></header>
+<main id="content" class="studio">
+<div class="request"><div class="request-top"><b>Заявка</b><i></i><i></i><a href="index.html" aria-label="Закрыть">×</a></div>
+<div class="request-body"><h1>Как с тобой связаться?</h1><p>Оставь контакты, чтобы администратор подтвердил заявку</p>
+<div class="selection"><b>Твой выбор</b><strong id="choice"></strong></div>
+<a id="change" href="schedule.html">Выбрать занятие</a>
+<form><label>Имя<input name="client" required maxlength="60" autocomplete="given-name" placeholder="Как к тебе обращаться"></label>
+<label>Телефон<input type="tel" name="phone" required autocomplete="tel" placeholder="+7 (___) ___-__-__"></label>
+<fieldset><legend>Как удобнее связаться?</legend><label><input type="radio" name="channel" value="Звонок" checked><span>Звонок</span></label><label><input type="radio" name="channel" value="Telegram" ><span>Telegram</span></label><label><input type="radio" name="channel" value="ВКонтакте" ><span>ВКонтакте</span></label></fieldset><label hidden id="handle">Ссылка или имя пользователя<input name="handle" maxlength="120" placeholder="@username"></label>
+<label class="booking-consent"><input type="checkbox" name="consent" required>Даю согласие на обработку моих персональных данных для связи по заявке</label>
+<p role=status></p>
+<button class="pill green">Записаться</button><a class="return-link" href="index.html">Вернуться без отправки</a></form></div></div>
+</main>
+<footer id="contacts">
+<div class="contact"><div><h2>Как нас<br>найти</h2><p>Нижний Новгород<br>Казанское шоссе, 8к2</p><a href="tel:+79200112777">+7 (920) 011-27-77</a><a class="pill" href="https://yandex.ru/maps/?rtext=~Нижний%20Новгород,%20Казанское%20шоссе,%208к2" target="_blank" rel="noopener">Проложить маршрут</a></div>
+<aside class="map" aria-label="Расположение студии"><iframe loading="lazy" title="Dance Fit Space на Яндекс Картах" src="https://yandex.ru/map-widget/v1/?oid=162265991573&amp;ol=biz&amp;z=16"></iframe><a href="https://yandex.ru/maps/org/dance_fit_space/162265991573/" target="_blank" rel="noopener">Открыть в Яндекс Картах</a></aside></div>
+<div class="links"><div><h3>О студии</h3><p>Танцы, йога в гамаках и пилатес<br>для детей, подростков и взрослых</p></div><div><a href="directions.html">Направления</a><button data-schedule>Расписание</button><a href="prices.html">Абонементы</a></div><div><a href="teachers.html">Преподаватели</a><a href="index.html#reviews">Отзывы</a><a href="prices.html#questions">Частые вопросы</a></div></div>
+<svg class="footer-line" viewBox="0 0 1440 218" fill="none" aria-hidden="true"><path pathLength="1" d="M-56 147 C113 213 300 93 251 44 C193 -13 128 157 336 164 C462 168 493 41 592 41 C717 41 821 180 676 180 C533 180 702 9 845 94 C1035 207 1218 105 1139 45 C1061 -14 975 145 1211 153 C1323 157 1399 68 1505 94" stroke="#9464ef" stroke-width="29" stroke-linecap="round"/></svg>
+<a href="#top" class="wordmark">Dance Fit Space</a></footer>
+<dialog aria-labelledby="modal-heading"><button class="close" aria-label="Закрыть">×</button><div id="modal-body"></div></dialog>
+</body></html>
